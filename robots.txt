@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://clairegrobertson.github.io/sitemap.xml
